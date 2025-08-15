@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Arc — Oversized</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #0b0b0b; color: #f2f2f2; font-family: sans-serif; }
+    video { object-fit: cover; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Top Bar -->
+  <div class="w-full bg-white text-black text-xs tracking-wider text-center py-2">
+    FRETE GRÁTIS acima de R$199 — Brasil inteiro
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-black/40 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 h-16">
+      <div class="font-black tracking-[0.3em] text-sm">NEXUS ARC</div>
+      <nav class="hidden md:flex gap-6 text-sm text-white/80">
+        <a href="#produtos" class="hover:text-white">Produtos</a>
+        <a href="#lookbook" class="hover:text-white">Lookbook</a>
+        <a href="#sobre" class="hover:text-white">Sobre</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+      </nav>
+      <a href="https://wa.me/5585999999999" class="inline-flex items-center gap-2 rounded-2xl bg-white text-black px-4 py-2 text-sm font-semibold hover:opacity-90">
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative min-h-[88vh] flex items-end justify-center text-center pb-16">
+    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full">
+      <source src="nexus-hero.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+    <div class="relative max-w-2xl space-y-6">
+      <span class="inline-block rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] uppercase tracking-widest">Drop exclusivo</span>
+      <h1 class="text-4xl md:text-6xl font-black leading-[1.05]">Oversized é lifestyle. Nexus é força e identidade.</h1>
+      <p class="text-white/80">Cortes amplos, caimento premium, estética brutal e clean.</p>
+      <div class="flex flex-col sm:flex-row items-center gap-3 justify-center">
+        <a href="#produtos" class="inline-flex items-center gap-2 rounded-2xl bg-white text-black px-5 py-3 font-semibold hover:opacity-90">
+          Comprar agora
+        </a>
+        <a href="#lookbook" class="inline-flex items-center gap-2 rounded-2xl border border-white/20 bg-white/5 text-white px-5 py-3 font-semibold hover:bg-white/10">
+          Coleção Lookbook
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 mt-auto">
+    <div class="max-w-7xl mx-auto py-10 flex flex-col md:flex-row items-center justify-between gap-4 px-4">
+      <div class="text-white/60 text-sm">© 2025 Nexus Arc. Todos os direitos reservados.</div>
+      <div class="flex items-center gap-6 text-sm">
+        <a href="#" class="text-white/70 hover:text-white">Política de Privacidade</a>
+        <a href="#" class="text-white/70 hover:text-white">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
